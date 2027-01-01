@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T11:14:02.894717+00:00",
+  "generated_at_utc": "2027-01-01T09:43:11.867051+00:00",
   "generator_version": "2.4-Composition-Checked",
   "rules": {
     "allowed_media_types": [
@@ -27,9 +27,9 @@
   "categories": {
     "Trending": {
       "selected_hero": {
-        "title": "Street Fighter",
+        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
         "type": "movie",
-        "item_id": "tt27419420",
+        "item_id": "tt36408401",
         "catalog_id": "mdblist.206584",
         "source_host": "image.tmdb.org",
         "source_dimensions": [
@@ -48,16 +48,16 @@
         {
           "category": "Trending",
           "catalog_id": "mdblist.206584",
-          "title": "You Can See Everything",
-          "item_id": "tt45368240",
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "item_id": "tt32558705",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
           "backdrop_status": "accepted",
           "backdrop_source_host": "image.tmdb.org",
           "backdrop_source_dimensions": [
-            2243,
-            1262
+            2765,
+            1555
           ],
           "status": "processed",
           "selected_for_hero": false
@@ -65,8 +65,25 @@
         {
           "category": "Trending",
           "catalog_id": "mdblist.206584",
-          "title": "Street Fighter",
-          "item_id": "tt27419420",
+          "title": "Focker In-Law",
+          "item_id": "tt34966140",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            2048,
+            1152
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Trending",
+          "catalog_id": "mdblist.206584",
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "item_id": "tt36408401",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -78,6 +95,91 @@
           ],
           "status": "processed",
           "selected_for_hero": true
+        },
+        {
+          "category": "Trending",
+          "catalog_id": "mdblist.206584",
+          "title": "Digger",
+          "item_id": "tt31450459",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3840,
+            2160
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Trending",
+          "catalog_id": "mdblist.206584",
+          "title": "Ebenezer",
+          "item_id": "tt38773219",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            1920,
+            1080
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Trending",
+          "catalog_id": "mdblist.206584",
+          "title": "Ghost Soldier",
+          "item_id": "tt38686316",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3840,
+            2160
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Trending",
+          "catalog_id": "mdblist.206584",
+          "title": "Ray Gunn",
+          "item_id": "tt18270542",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3840,
+            2160
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Trending",
+          "catalog_id": "mdblist.206584",
+          "title": "Spider-Man: Brand New Day",
+          "item_id": "tt22084616",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3840,
+            2160
+          ],
+          "status": "processed",
+          "selected_for_hero": false
         },
         {
           "category": "Trending",
@@ -99,8 +201,42 @@
         {
           "category": "Trending",
           "catalog_id": "mdblist.206584",
-          "title": "Spider-Man: Brand New Day",
-          "item_id": "tt22084616",
+          "title": "Dune: Part Two",
+          "item_id": "tt15239678",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3598,
+            2024
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Trending",
+          "catalog_id": "mdblist.206584",
+          "title": "Dune",
+          "item_id": "tt1160419",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            2900,
+            1631
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Trending",
+          "catalog_id": "mdblist.206584",
+          "title": "I Play Rocky",
+          "item_id": "tt11995650",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -116,144 +252,8 @@
         {
           "category": "Trending",
           "catalog_id": "mdblist.206584",
-          "title": "Heart of the Beast",
-          "item_id": "tt7526136",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3840,
-            2160
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Trending",
-          "catalog_id": "mdblist.206584",
-          "title": "Way of the Warrior Kid",
-          "item_id": "tt32213169",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3840,
-            2160
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Trending",
-          "catalog_id": "mdblist.206584",
-          "title": "The Mosquito Bowl",
-          "item_id": "tt36413910",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3840,
-            2160
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Trending",
-          "catalog_id": "mdblist.206584",
-          "title": "Guarding Stars",
-          "item_id": "tt6611324",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            1920,
-            1080
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Trending",
-          "catalog_id": "mdblist.206584",
-          "title": "Resident Evil",
-          "item_id": "tt35538033",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3840,
-            2160
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Trending",
-          "catalog_id": "mdblist.206584",
-          "title": "Wicker",
-          "item_id": "tt29611136",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3344,
-            1882
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Trending",
-          "catalog_id": "mdblist.206584",
-          "title": "Clashing Through the Snow",
-          "item_id": "tt39316936",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3840,
-            2160
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Trending",
-          "catalog_id": "mdblist.206584",
-          "title": "The Hunger Games",
-          "item_id": "tt1392170",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3840,
-            2160
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Trending",
-          "catalog_id": "mdblist.206584",
-          "title": "Breeder",
-          "item_id": "tt9213874",
+          "title": "Harry Potter and the Philosopher's Stone",
+          "item_id": "tt0241527",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -263,8 +263,8 @@
         {
           "category": "Trending",
           "catalog_id": "mdblist.206584",
-          "title": "The Social Reckoning",
-          "item_id": "tt37510326",
+          "title": "Proxies",
+          "item_id": "tt38973703",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -274,8 +274,8 @@
         {
           "category": "Trending",
           "catalog_id": "mdblist.206584",
-          "title": "The Hunger Games: Catching Fire",
-          "item_id": "tt1951264",
+          "title": "Clayface",
+          "item_id": "tt34890576",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -285,8 +285,8 @@
         {
           "category": "Trending",
           "catalog_id": "mdblist.207259",
-          "title": "Dexter: Resurrection",
-          "item_id": "tt33043892",
+          "title": "Harry Potter",
+          "item_id": "tt13918446",
           "expected_type": "series",
           "catalog_type": "series",
           "poster_status": "not_checked",
@@ -297,9 +297,9 @@
     },
     "Popular": {
       "selected_hero": {
-        "title": "The Mosquito Bowl",
+        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
         "type": "movie",
-        "item_id": "tt36413910",
+        "item_id": "tt36408401",
         "catalog_id": "mdblist.221823",
         "source_host": "image.tmdb.org",
         "source_dimensions": [
@@ -318,8 +318,8 @@
         {
           "category": "Popular",
           "catalog_id": "mdblist.221823",
-          "title": "The Mosquito Bowl",
-          "item_id": "tt36413910",
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "item_id": "tt36408401",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -335,42 +335,8 @@
         {
           "category": "Popular",
           "catalog_id": "mdblist.221823",
-          "title": "Guarding Stars",
-          "item_id": "tt6611324",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            1920,
-            1080
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Popular",
-          "catalog_id": "mdblist.221823",
-          "title": "Steps",
-          "item_id": "tt14413964",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            2560,
-            1440
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Popular",
-          "catalog_id": "mdblist.221823",
-          "title": "The Hunger Games",
-          "item_id": "tt1392170",
+          "title": "Ray Gunn",
+          "item_id": "tt18270542",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -386,8 +352,25 @@
         {
           "category": "Popular",
           "catalog_id": "mdblist.221823",
-          "title": "Way of the Warrior Kid",
-          "item_id": "tt32213169",
+          "title": "Dune",
+          "item_id": "tt1160419",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            2900,
+            1631
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Popular",
+          "catalog_id": "mdblist.221823",
+          "title": "Home Alone",
+          "item_id": "tt0099785",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -403,8 +386,8 @@
         {
           "category": "Popular",
           "catalog_id": "mdblist.221823",
-          "title": "Spider-Man: Brand New Day",
-          "item_id": "tt22084616",
+          "title": "Ghost Soldier",
+          "item_id": "tt38686316",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -420,8 +403,25 @@
         {
           "category": "Popular",
           "catalog_id": "mdblist.221823",
-          "title": "Clashing Through the Snow",
-          "item_id": "tt39316936",
+          "title": "Dune: Part Two",
+          "item_id": "tt15239678",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3598,
+            2024
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Popular",
+          "catalog_id": "mdblist.221823",
+          "title": "Verity",
+          "item_id": "tt32261958",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -437,8 +437,8 @@
         {
           "category": "Popular",
           "catalog_id": "mdblist.221823",
-          "title": "Street Fighter",
-          "item_id": "tt27419420",
+          "title": "The Man with the Bag",
+          "item_id": "tt16995302",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -454,8 +454,8 @@
         {
           "category": "Popular",
           "catalog_id": "mdblist.221823",
-          "title": "The Hunger Games: The Ballad of Songbirds & Snakes",
-          "item_id": "tt10545296",
+          "title": "I Play Rocky",
+          "item_id": "tt11995650",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -464,23 +464,6 @@
           "backdrop_source_dimensions": [
             3840,
             2160
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Popular",
-          "catalog_id": "mdblist.221823",
-          "title": "Wicker",
-          "item_id": "tt29611136",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3344,
-            1882
           ],
           "status": "processed",
           "selected_for_hero": false
@@ -505,19 +488,58 @@
         {
           "category": "Popular",
           "catalog_id": "mdblist.221823",
-          "title": "The End of Oak Street",
-          "item_id": "tt27165187",
+          "title": "Die Hard",
+          "item_id": "tt0095016",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
           "backdrop_status": "accepted",
           "backdrop_source_host": "image.tmdb.org",
           "backdrop_source_dimensions": [
-            3840,
-            2160
+            2240,
+            1260
           ],
           "status": "processed",
           "selected_for_hero": false
+        },
+        {
+          "category": "Popular",
+          "catalog_id": "mdblist.221823",
+          "title": "Once Upon a Time in... Hollywood",
+          "item_id": "tt7131622",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            2560,
+            1440
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Popular",
+          "catalog_id": "mdblist.221823",
+          "title": "Spider-Man: Brand New Day",
+          "item_id": "tt22084616",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "duplicate URL or backdrop limit reached",
+          "status": "processed"
+        },
+        {
+          "category": "Popular",
+          "catalog_id": "mdblist.221823",
+          "title": "Home Alone 2: Lost in New York",
+          "item_id": "tt0104431",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "duplicate URL or backdrop limit reached",
+          "status": "processed"
         },
         {
           "category": "Popular",
@@ -532,31 +554,9 @@
         },
         {
           "category": "Popular",
-          "catalog_id": "mdblist.221823",
-          "title": "Madden",
-          "item_id": "tt24818230",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "duplicate URL or backdrop limit reached",
-          "status": "processed"
-        },
-        {
-          "category": "Popular",
-          "catalog_id": "mdblist.221823",
-          "title": "Breeder",
-          "item_id": "tt9213874",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "duplicate URL or backdrop limit reached",
-          "status": "processed"
-        },
-        {
-          "category": "Popular",
           "catalog_id": "mdblist.221824",
-          "title": "Blade Runner 2099",
-          "item_id": "tt18224594",
+          "title": "Dexter: Resurrection",
+          "item_id": "tt33043892",
           "expected_type": "series",
           "catalog_type": "series",
           "poster_status": "not_checked",
@@ -567,9 +567,9 @@
     },
     "Latest Releases": {
       "selected_hero": {
-        "title": "Les K d'Or",
+        "title": "Digger",
         "type": "movie",
-        "item_id": "tt35568188",
+        "item_id": "tt31450459",
         "catalog_id": "mdblist.207268",
         "source_host": "image.tmdb.org",
         "source_dimensions": [
@@ -588,25 +588,8 @@
         {
           "category": "Latest Releases",
           "catalog_id": "mdblist.207268",
-          "title": "Les K d'Or",
-          "item_id": "tt35568188",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3840,
-            2160
-          ],
-          "status": "processed",
-          "selected_for_hero": true
-        },
-        {
-          "category": "Latest Releases",
-          "catalog_id": "mdblist.207268",
-          "title": "Street Fighter",
-          "item_id": "tt27419420",
+          "title": "Santiago: The Camino Therapy",
+          "item_id": "tt39814688",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -622,8 +605,92 @@
         {
           "category": "Latest Releases",
           "catalog_id": "mdblist.207268",
-          "title": "The Mosquito Bowl",
-          "item_id": "tt36413910",
+          "title": "Focker In-Law",
+          "item_id": "tt34966140",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            2048,
+            1152
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Latest Releases",
+          "catalog_id": "mdblist.207268",
+          "title": "Gorky Resort",
+          "item_id": "tt32869207",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "too small; requires at least 1920x1080",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            1280,
+            720
+          ],
+          "status": "processed"
+        },
+        {
+          "category": "Latest Releases",
+          "catalog_id": "mdblist.207268",
+          "title": "Ebenezer",
+          "item_id": "tt38773219",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            1920,
+            1080
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Latest Releases",
+          "catalog_id": "mdblist.207268",
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "item_id": "tt32558705",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            2765,
+            1555
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Latest Releases",
+          "catalog_id": "mdblist.207268",
+          "title": "Digger",
+          "item_id": "tt31450459",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3840,
+            2160
+          ],
+          "status": "processed",
+          "selected_for_hero": true
+        },
+        {
+          "category": "Latest Releases",
+          "catalog_id": "mdblist.207268",
+          "title": "Ghost Soldier",
+          "item_id": "tt38686316",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -639,127 +706,8 @@
         {
           "category": "Latest Releases",
           "catalog_id": "mdblist.207268",
-          "title": "Wicker",
-          "item_id": "tt29611136",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3344,
-            1882
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Latest Releases",
-          "catalog_id": "mdblist.207268",
-          "title": "Way of the Warrior Kid",
-          "item_id": "tt32213169",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3840,
-            2160
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Latest Releases",
-          "catalog_id": "mdblist.207268",
-          "title": "The Social Reckoning",
-          "item_id": "tt37510326",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            2841,
-            1598
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Latest Releases",
-          "catalog_id": "mdblist.207268",
-          "title": "Fjord",
-          "item_id": "tt35410859",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3840,
-            2160
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Latest Releases",
-          "catalog_id": "mdblist.207268",
-          "title": "Breeder",
-          "item_id": "tt9213874",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3000,
-            1687
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Latest Releases",
-          "catalog_id": "mdblist.207268",
-          "title": "Clashing Through the Snow",
-          "item_id": "tt39316936",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3840,
-            2160
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Latest Releases",
-          "catalog_id": "mdblist.207268",
-          "title": "Perfect Liars",
-          "item_id": "tt18351090",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3000,
-            1687
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "Latest Releases",
-          "catalog_id": "mdblist.207268",
-          "title": "Steps",
-          "item_id": "tt14413964",
+          "title": "Chronovisor",
+          "item_id": "tt39196981",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -775,8 +723,24 @@
         {
           "category": "Latest Releases",
           "catalog_id": "mdblist.207268",
-          "title": "Best Pancakes in the County",
-          "item_id": "tt38258118",
+          "title": "The Unknown",
+          "item_id": "tt32359586",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "embedded black borders/background detected (left/right black bands 12%/16%)",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3840,
+            2160
+          ],
+          "status": "processed"
+        },
+        {
+          "category": "Latest Releases",
+          "catalog_id": "mdblist.207268",
+          "title": "Jim Queen",
+          "item_id": "tt36955518",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -792,41 +756,92 @@
         {
           "category": "Latest Releases",
           "catalog_id": "mdblist.207268",
-          "title": "Things We Don't Say",
-          "item_id": "tt37096260",
+          "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "item_id": "tt36408401",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
-          "backdrop_status": "duplicate URL or backdrop limit reached",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3840,
+            2160
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Latest Releases",
+          "catalog_id": "mdblist.207268",
+          "title": "Club Kid",
+          "item_id": "tt38058097",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "too small; requires at least 1920x1080",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            1917,
+            1077
+          ],
           "status": "processed"
         },
         {
           "category": "Latest Releases",
           "catalog_id": "mdblist.207268",
-          "title": "Madden",
-          "item_id": "tt24818230",
+          "title": "Jimmy",
+          "item_id": "tt31179962",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
-          "backdrop_status": "duplicate URL or backdrop limit reached",
-          "status": "processed"
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3840,
+            2160
+          ],
+          "status": "processed",
+          "selected_for_hero": false
         },
         {
           "category": "Latest Releases",
           "catalog_id": "mdblist.207268",
-          "title": "Gentle Monster",
-          "item_id": "tt37020296",
+          "title": "The Cat in the Hat",
+          "item_id": "tt2321555",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
-          "backdrop_status": "duplicate URL or backdrop limit reached",
-          "status": "processed"
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3840,
+            2159
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "Latest Releases",
+          "catalog_id": "mdblist.207268",
+          "title": "The Watcher",
+          "item_id": "tt39480279",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3840,
+            2160
+          ],
+          "status": "processed",
+          "selected_for_hero": false
         },
         {
           "category": "Latest Releases",
           "catalog_id": "mdblist.208593",
-          "title": "Blade Runner 2099",
-          "item_id": "tt18224594",
+          "title": "Harry Potter",
+          "item_id": "tt13918446",
           "expected_type": "series",
           "catalog_type": "series",
           "poster_status": "not_checked",
@@ -837,9 +852,9 @@
     },
     "Top Rated": {
       "selected_hero": {
-        "title": "The Shawshank Redemption",
+        "title": "The Lord of the Rings: The Return of the King",
         "type": "movie",
-        "item_id": "tt0111161",
+        "item_id": "tt0167260",
         "catalog_id": "mdblist.207276",
         "source_host": "image.tmdb.org",
         "source_dimensions": [
@@ -866,11 +881,11 @@
           "backdrop_status": "accepted",
           "backdrop_source_host": "image.tmdb.org",
           "backdrop_source_dimensions": [
-            3840,
-            2160
+            2560,
+            1440
           ],
           "status": "processed",
-          "selected_for_hero": true
+          "selected_for_hero": false
         },
         {
           "category": "Top Rated",
@@ -880,11 +895,11 @@
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
-          "backdrop_status": "embedded black borders/background detected (left/right black bands 4%/15%)",
+          "backdrop_status": "embedded black borders/background detected (left/right black bands 30%/29%, top/bottom black bands 3%/10%)",
           "backdrop_source_host": "image.tmdb.org",
           "backdrop_source_dimensions": [
-            1920,
-            1080
+            3840,
+            2160
           ],
           "status": "processed"
         },
@@ -913,13 +928,14 @@
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
-          "backdrop_status": "embedded black borders/background detected (left/right black bands 6%/4%)",
+          "backdrop_status": "accepted",
           "backdrop_source_host": "image.tmdb.org",
           "backdrop_source_dimensions": [
-            3840,
-            2160
+            3000,
+            1688
           ],
-          "status": "processed"
+          "status": "processed",
+          "selected_for_hero": false
         },
         {
           "category": "Top Rated",
@@ -936,7 +952,7 @@
             2160
           ],
           "status": "processed",
-          "selected_for_hero": false
+          "selected_for_hero": true
         },
         {
           "category": "Top Rated",
@@ -983,8 +999,8 @@
           "backdrop_status": "accepted",
           "backdrop_source_host": "image.tmdb.org",
           "backdrop_source_dimensions": [
-            1920,
-            1080
+            3840,
+            2160
           ],
           "status": "processed",
           "selected_for_hero": false
@@ -1082,14 +1098,8 @@
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            2560,
-            1440
-          ],
-          "status": "processed",
-          "selected_for_hero": false
+          "backdrop_status": "duplicate URL or backdrop limit reached",
+          "status": "processed"
         },
         {
           "category": "Top Rated",
@@ -1117,9 +1127,9 @@
     },
     "For You": {
       "selected_hero": {
-        "title": "Prisoners",
+        "title": "S4: The Bob Lazar Story",
         "type": "movie",
-        "item_id": "tt1392214",
+        "item_id": "tt37605896",
         "catalog_id": "aicat_list_203374",
         "source_host": "image.tmdb.org",
         "source_dimensions": [
@@ -1138,58 +1148,8 @@
         {
           "category": "For You",
           "catalog_id": "aicat_list_203374",
-          "title": "West of Memphis",
-          "item_id": "tt2130321",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            2999,
-            1687
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "For You",
-          "catalog_id": "aicat_list_203374",
-          "title": "Paradise Lost 3: Purgatory",
-          "item_id": "tt2028530",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "embedded black borders/background detected (left/right black bands 29%/29%, top/bottom black bands 6%/15%)",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            1920,
-            1080
-          ],
-          "status": "processed"
-        },
-        {
-          "category": "For You",
-          "catalog_id": "aicat_list_203374",
-          "title": "The Rise of the Red Hot Chili Peppers: Our Brother, Hillel",
-          "item_id": "tt36971084",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            2048,
-            1152
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "For You",
-          "catalog_id": "aicat_list_203374",
-          "title": "The Internet's Own Boy: The Story of Aaron Swartz",
-          "item_id": "tt3268458",
+          "title": "O.J.: Made in America",
+          "item_id": "tt5275892",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -1205,8 +1165,25 @@
         {
           "category": "For You",
           "catalog_id": "aicat_list_203374",
-          "title": "Prisoners",
-          "item_id": "tt1392214",
+          "title": "Cartel Land",
+          "item_id": "tt4126304",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            1920,
+            1080
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "For You",
+          "catalog_id": "aicat_list_203374",
+          "title": "S4: The Bob Lazar Story",
+          "item_id": "tt37605896",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -1222,16 +1199,16 @@
         {
           "category": "For You",
           "catalog_id": "aicat_list_203374",
-          "title": "Mommy Dead and Dearest",
-          "item_id": "tt6442978",
+          "title": "Tell Me Who I Am",
+          "item_id": "tt10915286",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
           "backdrop_status": "accepted",
           "backdrop_source_host": "image.tmdb.org",
           "backdrop_source_dimensions": [
-            3840,
-            2160
+            2048,
+            1152
           ],
           "status": "processed",
           "selected_for_hero": false
@@ -1239,8 +1216,25 @@
         {
           "category": "For You",
           "catalog_id": "aicat_list_203374",
-          "title": "13 Tzameti",
-          "item_id": "tt0475169",
+          "title": "The Dissident",
+          "item_id": "tt11382384",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3000,
+            1688
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "For You",
+          "catalog_id": "aicat_list_203374",
+          "title": "Into the Abyss",
+          "item_id": "tt1972663",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -1256,8 +1250,59 @@
         {
           "category": "For You",
           "catalog_id": "aicat_list_203374",
-          "title": "Lover, Stalker, Killer",
-          "item_id": "tt30852970",
+          "title": "Godzilla Minus Zero",
+          "item_id": "tt34384661",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3840,
+            2160
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "For You",
+          "catalog_id": "aicat_list_203374",
+          "title": "Won't You Be My Neighbor?",
+          "item_id": "tt7681902",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3840,
+            2160
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "For You",
+          "catalog_id": "aicat_list_203374",
+          "title": "Going Clear: Scientology and the Prison of Belief",
+          "item_id": "tt4257858",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "accepted",
+          "backdrop_source_host": "image.tmdb.org",
+          "backdrop_source_dimensions": [
+            3000,
+            1688
+          ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "For You",
+          "catalog_id": "aicat_list_203374",
+          "title": "13 Tzameti",
+          "item_id": "tt0475169",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
@@ -1290,108 +1335,58 @@
         {
           "category": "For You",
           "catalog_id": "aicat_list_203374",
-          "title": "The Alabama Solution",
-          "item_id": "tt35307139",
+          "title": "Louis Theroux: Inside the Manosphere",
+          "item_id": "tt39792948",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
-          "backdrop_status": "too small; requires at least 1920x1080",
+          "backdrop_status": "accepted",
           "backdrop_source_host": "image.tmdb.org",
           "backdrop_source_dimensions": [
-            1280,
-            720
+            2400,
+            1350
           ],
+          "status": "processed",
+          "selected_for_hero": false
+        },
+        {
+          "category": "For You",
+          "catalog_id": "aicat_list_203374",
+          "title": "The Girl with the Needle",
+          "item_id": "tt10236164",
+          "expected_type": "movie",
+          "catalog_type": "movie",
+          "poster_status": "accepted",
+          "backdrop_status": "duplicate URL or backdrop limit reached",
           "status": "processed"
         },
         {
           "category": "For You",
           "catalog_id": "aicat_list_203374",
-          "title": "May God Save Us",
-          "item_id": "tt4944596",
+          "title": "Crime 101",
+          "item_id": "tt32430579",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3840,
-            2160
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "For You",
-          "catalog_id": "aicat_list_203374",
-          "title": "The Punisher: One Last Kill",
-          "item_id": "tt36042156",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "embedded black borders/background detected (left/right black bands 28%/28%)",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            2276,
-            1280
-          ],
+          "backdrop_status": "duplicate URL or backdrop limit reached",
           "status": "processed"
         },
         {
           "category": "For You",
           "catalog_id": "aicat_list_203374",
-          "title": "Knox Goes Away",
-          "item_id": "tt20115766",
+          "title": "Unthinkable",
+          "item_id": "tt0914863",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            3840,
-            2160
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "For You",
-          "catalog_id": "aicat_list_203374",
-          "title": "Cartel Land",
-          "item_id": "tt4126304",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            1920,
-            1080
-          ],
-          "status": "processed",
-          "selected_for_hero": false
-        },
-        {
-          "category": "For You",
-          "catalog_id": "aicat_list_203374",
-          "title": "Into the Abyss",
-          "item_id": "tt1972663",
-          "expected_type": "movie",
-          "catalog_type": "movie",
-          "poster_status": "accepted",
-          "backdrop_status": "accepted",
-          "backdrop_source_host": "image.tmdb.org",
-          "backdrop_source_dimensions": [
-            1920,
-            1080
-          ],
-          "status": "processed",
-          "selected_for_hero": false
+          "backdrop_status": "duplicate URL or backdrop limit reached",
+          "status": "processed"
         },
         {
           "category": "For You",
           "catalog_id": "aicat_list_203375",
-          "title": "Presumed Innocent",
-          "item_id": "tt17677860",
+          "title": "Behzat Ç.: The Story of a Rebel Cop",
+          "item_id": "tt1795096",
           "expected_type": "series",
           "catalog_type": "series",
           "poster_status": "not_checked",
@@ -1401,8 +1396,8 @@
         {
           "category": "For You",
           "catalog_id": "aicat_list_203376",
-          "title": "The Widower: 'Til Death Do Us Part",
-          "item_id": "tt44568097",
+          "title": "UNABOMBER",
+          "item_id": "tt6933238",
           "expected_type": "movie",
           "catalog_type": "movie",
           "poster_status": "not_checked",
@@ -1412,8 +1407,8 @@
         {
           "category": "For You",
           "catalog_id": "aicat_list_203377",
-          "title": "The Neighborhood",
-          "item_id": "tt7942794",
+          "title": "Chicago Fire",
+          "item_id": "tt2261391",
           "expected_type": "series",
           "catalog_type": "series",
           "poster_status": "not_checked",
